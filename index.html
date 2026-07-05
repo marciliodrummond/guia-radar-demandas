@@ -66,6 +66,39 @@ body, .hero, .toc-section, main, section, .scene-card, .scene-body, .cta-final, 
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">  <!-- /SI mandatory assets -->
 <style id="si-ai-agentic-style">
+
+
+/* SI sector examples styles start */
+.si-sector-examples,
+.si-sector-examples *{box-sizing:border-box}
+.si-sector-examples{position:relative;overflow:hidden;padding:clamp(56px,8vw,92px) 0;background:
+radial-gradient(circle at 14% 0%,rgba(45,212,191,.14),transparent 28%),
+linear-gradient(180deg,rgba(8,13,18,.96),rgba(13,18,24,.98));color:#f7f3e8}
+.si-sector-examples::before{content:"";position:absolute;inset:0;background-image:
+linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px),
+linear-gradient(180deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,rgba(0,0,0,.45),transparent 70%);pointer-events:none}
+.si-sector-wrap{position:relative;z-index:1;width:min(1120px,calc(100% - 32px));margin:0 auto}
+.si-sector-kicker{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;padding:7px 10px;border:1px solid rgba(212,175,55,.42);border-radius:999px;color:#e8c766;background:rgba(212,175,55,.08);font:700 11px/1.1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.si-sector-title{max-width:900px;margin:0;color:#fff;font:800 clamp(28px,4vw,48px)/1.04 Inter,system-ui,sans-serif;letter-spacing:0}
+.si-sector-lead{max-width:860px;margin:18px 0 0;color:rgba(247,243,232,.78);font:400 clamp(16px,2vw,19px)/1.62 Inter,system-ui,sans-serif}
+.si-sector-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.si-sector-card{min-width:0;display:flex;flex-direction:column;gap:16px;padding:20px;border:1px solid rgba(255,255,255,.12);border-radius:8px;background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.035));box-shadow:0 22px 58px rgba(0,0,0,.28);overflow:hidden}
+.si-sector-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.si-sector-badge{flex:0 0 auto;display:grid;place-items:center;width:38px;height:38px;border-radius:8px;border:1px solid rgba(45,212,191,.36);background:rgba(45,212,191,.11);color:#7ee7d8;font:800 14px/1 Inter,system-ui,sans-serif}
+.si-sector-card h3{margin:0;color:#fff;font:800 21px/1.15 Inter,system-ui,sans-serif;letter-spacing:0}
+.si-sector-tag{display:inline-flex;align-items:center;white-space:nowrap;border:1px solid rgba(212,175,55,.36);border-radius:999px;padding:6px 8px;color:#f1d680;background:rgba(212,175,55,.08);font:700 11px/1 Inter,system-ui,sans-serif}
+.si-sector-label{margin:0 0 6px;color:#e8c766;font:800 11px/1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.si-sector-copy{margin:0;color:rgba(247,243,232,.82);font:400 15px/1.58 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+.si-sector-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.si-sector-step{position:relative;min-width:0;padding:12px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:rgba(2,6,12,.36);color:rgba(247,243,232,.86);font:700 13px/1.25 Inter,system-ui,sans-serif;text-align:center;overflow-wrap:anywhere}
+.si-sector-step span{display:block;margin-bottom:5px;color:#7ee7d8;font:800 10px/1 Inter,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.si-sector-outcome{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto}
+.si-sector-outcome>div{min-width:0;padding:13px;border-radius:8px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.045)}
+.si-sector-note{margin-top:18px;padding:16px 18px;border:1px solid rgba(45,212,191,.25);border-radius:8px;background:rgba(45,212,191,.07);color:rgba(247,243,232,.82);font:700 14px/1.5 Inter,system-ui,sans-serif}
+@media (max-width:860px){.si-sector-grid{grid-template-columns:1fr}.si-sector-outcome{grid-template-columns:1fr}.si-sector-card{padding:18px}.si-sector-title{font-size:clamp(27px,8vw,40px)}}
+@media (max-width:560px){.si-sector-wrap{width:min(100% - 24px,1120px)}.si-sector-examples{padding:48px 0}.si-sector-card-head{display:grid;grid-template-columns:auto 1fr}.si-sector-tag{grid-column:1/-1;justify-content:center;white-space:normal;text-align:center}.si-sector-flow{grid-template-columns:1fr}.si-sector-step{text-align:left}.si-sector-card h3{font-size:20px}}
+/* SI sector examples styles end */
+
 /* SI solutions lab styles start */
 .skip-link:focus:not(:focus-visible){transform:translateY(-180%)!important}
 .si-solutions-lab{position:relative;z-index:2;margin:34px auto 48px;width:min(100% - 32px,1120px);border:1px solid rgba(226,192,116,.24);border-radius:8px;background:linear-gradient(135deg,rgba(9,13,18,.97),rgba(18,23,27,.95));box-shadow:0 26px 74px rgba(0,0,0,.32);overflow:hidden}
@@ -215,9 +248,124 @@ body, .hero, .toc-section, main, section, .scene-card, .scene-body, .cta-final, 
   </div>
 </section>
 <!-- SI solutions lab end -->
+<!-- SI sector examples start -->
+<section class="si-sector-examples reveal" id="exemplos-praticos-por-segmento" aria-labelledby="sector-examples-title">
+  <div class="si-sector-wrap">
+    <p class="si-sector-kicker">Aplicações por segmento</p>
+    <h2 class="si-sector-title" id="sector-examples-title">Exemplos práticos: radar de demandas críticas antes do incêndio.</h2>
+    <p class="si-sector-lead">O problema quase nunca é falta de informação. É informação crítica chegando tarde, sem prioridade e sem dono. Um radar com agentes transforma sinais soltos em fila de decisão.</p>
+    <div class="si-sector-grid">
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">JU</div>
+    <div><h3>Prazo e cliente crítico no mesmo painel</h3></div>
+    <span class="si-sector-tag">Jurídico</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">Publicações, mensagens de cliente, audiências e documentos chegam por canais diferentes. A equipe percebe risco quando a urgência já está instalada.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>Publicações, e-mail e WhatsApp</div>
+    <div class="si-sector-step"><span>Agente</span>Agente classifica prazo, risco e responsável</div>
+    <div class="si-sector-step"><span>Resultado</span>Fila crítica com SLA e prova</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">Menos surpresa, menos retrabalho e mais clareza sobre o que precisa ser resolvido hoje.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Radar jurídico de prazos, clientes sensíveis e demandas sem dono.</p>
+    </div>
+  </div>
+</article>
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">CO</div>
+    <div><h3>Obrigações e pedidos fora de ordem</h3></div>
+    <span class="si-sector-tag">Contabilidade</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">Fiscalizações, certidões, folha, fechamento e dúvidas de clientes competem pela atenção da equipe sem régua clara.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>Portal, e-mail e tickets</div>
+    <div class="si-sector-step"><span>Agente</span>Agente prioriza vencimento, multa e impacto</div>
+    <div class="si-sector-step"><span>Resultado</span>Fila por risco e responsável</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">A equipe deixa de trabalhar pelo barulho do cliente e passa a trabalhar por risco e prazo real.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Radar de obrigações críticas com alerta de multa, bloqueio e cliente estratégico.</p>
+    </div>
+  </div>
+</article>
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">IM</div>
+    <div><h3>Pendência que derruba fechamento</h3></div>
+    <span class="si-sector-tag">Imobiliária</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">Uma vistoria atrasada, uma certidão vencida ou uma dúvida de contrato pode derrubar uma venda que parecia encaminhada.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>CRM, agenda e documentos</div>
+    <div class="si-sector-step"><span>Agente</span>Agente detecta pendência e impacto</div>
+    <div class="si-sector-step"><span>Resultado</span>Alerta para corretor e administrativo</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">Mais negócios seguem até assinatura porque os bloqueios aparecem antes da ruptura.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Radar de fechamento com status de proposta, documentação, vistoria e contrato.</p>
+    </div>
+  </div>
+</article>
+<article class="si-sector-card">
+  <div class="si-sector-card-head">
+    <div class="si-sector-badge" aria-hidden="true">SA</div>
+    <div><h3>Autorização, glosa e reclamação antes de virar crise</h3></div>
+    <span class="si-sector-tag">Saúde</span>
+  </div>
+  <div>
+    <p class="si-sector-label">Cena real</p>
+    <p class="si-sector-copy">Pedidos de autorização, negativa de convênio e reclamações ficam espalhados entre recepção, faturamento e WhatsApp.</p>
+  </div>
+  <div class="si-sector-flow" aria-label="Fluxo visual com IA">
+    <div class="si-sector-step"><span>Entrada</span>Agenda, convênio e atendimento</div>
+    <div class="si-sector-step"><span>Agente</span>Agente mede urgência, valor e risco</div>
+    <div class="si-sector-step"><span>Resultado</span>Fila crítica com dono e prazo</div>
+  </div>
+  <div class="si-sector-outcome">
+    <div>
+      <p class="si-sector-label">Ganho tangível</p>
+      <p class="si-sector-copy">Menos perda financeira, menos atrito com paciente e mais controle sobre gargalos assistenciais e administrativos.</p>
+    </div>
+    <div>
+      <p class="si-sector-label">Piloto recomendado</p>
+      <p class="si-sector-copy">Radar de autorizações, glosas e experiências críticas do paciente.</p>
+    </div>
+  </div>
+</article>
+    </div>
+    <div class="si-sector-note">A camada de radar pode ser ligada ao e-mail, WhatsApp, CRM, agenda, sistemas internos e documentos, sempre com regras de governança.</div>
+  </div>
+</section>
+<!-- SI sector examples end -->
 
-
-    <section class="toc-section reveal" aria-label="Mapa do guia">
+<section class="toc-section reveal" aria-label="Mapa do guia">
       <div class="wrap">
         <div class="toc-kicker"><div>Mapa do guia — <span style="color:var(--c-muted);letter-spacing:.06em;text-transform:none;font-weight:700">22 minutos no total</span></div></div>
         <nav class="toc-cloud" aria-label="Navegação rápida">
@@ -307,7 +455,7 @@ body, .hero, .toc-section, main, section, .scene-card, .scene-body, .cta-final, 
 
     <section class="cta-final reveal"><div class="wrap"><h2>Antes de fechar a aba, escolha: <span class="gold">controlar sinais ou construir arquitetura</span>.</h2><p>Se você quer implementar um Radar de Demandas Críticas com governança, IA aplicada e escala segura, fale com a equipe da Super Inteligênc[IA]. O primeiro passo é entender onde o risco entra na sua operação.</p><a class="btn-primary" href="https://wa.me/message/NSPS5ULND5FNP1" target="_blank" rel="noopener">Falar com a equipe no WhatsApp</a></div></section>
 
-    <section class="expert-section reveal"><div class="wrap"><div class="expert-card"><div class="expert-photo" style="background:url("marcilio-especialista.png") center/cover no-repeat" role="img" aria-label="Marcílio Guedes Drummond"></div><div class="expert-info"><h2>Conheça o especialista</h2><p class="expert-bio"><strong>Marcílio Guedes Drummond</strong> é advogado, empresário e fundador da Super Inteligênc[IA]. Atua na interseção entre Direito, IA, automação estratégica, gestão e modelos de negócio para advogados, empreendedores e negócios de serviços.</p><p class="expert-bio">É formado em Direito pela UFMG e em Design de Serviços e Produtos pelo MIT, autor de livros sobre Inteligência Artificial e Direito, mentor do Sebrae Nacional e referência em aplicação prática de IA para operações profissionais.</p><div class="expert-tags"><span class="expert-tag">Advogado & Empresário</span><span class="expert-tag">Design de Serviços e Produtos (MIT)</span><span class="expert-tag">IA aplicada à advocacia</span><span class="expert-tag">Gestão e escala segura</span><span class="expert-tag">Mentor Sebrae Nacional</span></div><div class="expert-stats"><span class="expert-stat">+460k audiência</span><span class="expert-stat">+170k no YouTube</span><span class="expert-stat">+100k clientes</span><span class="expert-stat">14 livros publicados</span><span class="expert-stat">+R$ 1,5 bi em valor gerado</span></div></div></div></div></section>
+    <section class="expert-section reveal"><div class="wrap"><div class="expert-card"><div class="expert-photo" style="background:url('marcilio-especialista.png') center/cover no-repeat" role="img" aria-label="Marcílio Guedes Drummond"></div><div class="expert-info"><h2>Conheça o especialista</h2><p class="expert-bio"><strong>Marcílio Guedes Drummond</strong> é advogado, empresário e fundador da Super Inteligênc[IA]. Atua na interseção entre Direito, IA, automação estratégica, gestão e modelos de negócio para advogados, empreendedores e negócios de serviços.</p><p class="expert-bio">É formado em Direito pela UFMG e em Design de Serviços e Produtos pelo MIT, autor de livros sobre Inteligência Artificial e Direito, mentor do Sebrae Nacional e referência em aplicação prática de IA para operações profissionais.</p><div class="expert-tags"><span class="expert-tag">Advogado & Empresário</span><span class="expert-tag">Design de Serviços e Produtos (MIT)</span><span class="expert-tag">IA aplicada à advocacia</span><span class="expert-tag">Gestão e escala segura</span><span class="expert-tag">Mentor Sebrae Nacional</span></div><div class="expert-stats"><span class="expert-stat">+460k audiência</span><span class="expert-stat">+190k no YouTube</span><span class="expert-stat">+100k clientes</span><span class="expert-stat">14 livros publicados</span><span class="expert-stat">+R$ 1,5 bi em valor gerado</span></div></div></div></div></section>
   </main>
 
   <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg></button>
@@ -322,7 +470,6 @@ var navToggle=document.getElementById('navToggle');if(navToggle){navToggle.addEv
 var navSections=['cena-1','cena-2','cena-3','cena-4','cena-5','cena-6','cena-7','cena-8','faq'];var vprog=document.getElementById('vprog');var vdots=vprog?Array.prototype.slice.call(vprog.querySelectorAll('.vprog-dot')):[];var navObserver=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var id=e.target.id;document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+id)});vdots.forEach(function(d){d.classList.toggle('active',d.dataset.section===id)})}})},{threshold:.25,rootMargin:'-90px 0px -58% 0px'});navSections.forEach(function(id){var el=document.getElementById(id);if(el)navObserver.observe(el)});window.addEventListener('scroll',function(){if(vprog)vprog.classList.toggle('show',window.scrollY>400)},{passive:true});
 var toastTimer=null;function showToast(msg){var t=document.getElementById('toast');var m=document.getElementById('toastMsg');if(!t||!m)return;m.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.classList.remove('show')},3500)}
 document.querySelectorAll('.tool-btn,.btn-primary,.toc-pill').forEach(function(btn){btn.classList.add('ripple-wrap');btn.addEventListener('click',function(e){var rect=this.getBoundingClientRect();var ripple=document.createElement('span');ripple.className='ripple';var size=Math.max(rect.width,rect.height);ripple.style.width=ripple.style.height=size+'px';ripple.style.left=(e.clientX-rect.left-size/2)+'px';ripple.style.top=(e.clientY-rect.top-size/2)+'px';this.appendChild(ripple);setTimeout(function(){ripple.remove()},600)})});
-var milestones=[{pct:25,msg:'25% concluído — o problema invisível ficou claro.',fired:false},{pct:50,msg:'50% concluído — o fluxo do Radar já está montado.',fired:false},{pct:75,msg:'75% concluído — a conta oculta foi revelada.',fired:false},{pct:100,msg:'100% — Radar de Demandas Críticas completo.',fired:false}];window.addEventListener('scroll',function(){var h=document.body.scrollHeight-window.innerHeight;if(h<=0)return;var pct=Math.round(window.scrollY/h*100);milestones.forEach(function(m){if(!m.fired&&pct>=m.pct){m.fired=true;showToast(m.msg)}})},{passive:true});
 function formatBRL(n){return 'R$ '+Number(n||0).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})}function loadingResult(el){el.innerHTML='<div class="skeleton"></div>';el.classList.add('show')}
 function calcDiag(){var out=document.getElementById('diagResult');loadingResult(out);setTimeout(function(){var score=(+document.getElementById('dDinheiro').value)+(+document.getElementById('dRecon').value)+(+document.getElementById('dSaude').value)+(+document.getElementById('dTempo').value);var cls='score-low',level='Baixa criticidade',action='Registrar e revisar no ciclo semanal.';if(score>=6&&score<12){cls='score-med';level='Média criticidade';action='Definir responsável e prazo curto, com revisão em até 48 horas.'}if(score>=12){cls='score-high';level='Alta criticidade';action='Atribuir dono imediato, comunicação controlada e prova obrigatória de conclusão.'}out.innerHTML='<span class="score-card '+cls+'">'+level+' · '+score+'/16</span><div class="result-grid"><div class="result-item"><div class="ri-val">'+score+'</div><div class="ri-label">Pontuação</div></div><div class="result-item"><div class="ri-val">'+(score>=12?'Hoje':score>=6?'48h':'Semanal')+'</div><div class="ri-label">Ritmo sugerido</div></div><div class="result-item"><div class="ri-val">'+(score>=6?'Sim':'Opcional')+'</div><div class="ri-label">Prova obrigatória</div></div></div><p style="margin-top:14px">'+action+'</p>';showToast('Diagnóstico calculado com sucesso.');},350)}
 function calcCost(){var out=document.getElementById('costResult');loadingResult(out);setTimeout(function(){var vol=+document.getElementById('cVolume').value||0;var falha=(+document.getElementById('cFalha').value||0)/100;var horas=+document.getElementById('cHoras').value||0;var horaValor=+document.getElementById('cHoraValor').value||0;var incidente=+document.getElementById('cIncidente').value||0;var incQtd=+document.getElementById('cIncQtd').value||0;var sinaisFalhos=vol*falha;var custoRetrabalho=sinaisFalhos*horas*horaValor;var custoIncidente=incidente*incQtd;var total=custoRetrabalho+custoIncidente;var nivel=total>5000?'Alto':total>1500?'Médio':'Inicial';var cls=total>5000?'score-low':total>1500?'score-med':'score-high';out.innerHTML='<span class="score-card '+cls+'">Custo oculto '+nivel+'</span><div class="result-grid"><div class="result-item"><div class="ri-val">'+Math.round(sinaisFalhos)+'</div><div class="ri-label">Sinais falhos/mês</div></div><div class="result-item"><div class="ri-val">'+formatBRL(custoRetrabalho)+'</div><div class="ri-label">Retrabalho estimado</div></div><div class="result-item"><div class="ri-val">'+formatBRL(custoIncidente)+'</div><div class="ri-label">Incidentes graves</div></div><div class="result-item"><div class="ri-val" style="color:var(--c-gold)">'+formatBRL(total)+'</div><div class="ri-label">Total mensal</div></div></div><a class="share-btn" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent('Meu custo oculto estimado com demandas críticas sem controle: '+formatBRL(total)+' por mês. Guia Radar de Demandas Críticas: '+location.href)+'">Compartilhar no WhatsApp</a><p style="margin-top:14px">Se esse número incomoda, o problema já não é operacional. É estratégico.</p>';showToast('Custo oculto calculado.');},350)}
