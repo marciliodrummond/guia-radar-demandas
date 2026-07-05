@@ -1,0 +1,23 @@
+AUDITORIA DE CORREÇÃO - GUIA HTML
+
+Problema relatado:
+- O guia estava carregando com fundo preto e sem informação visível.
+
+Correções aplicadas:
+- Corrigido erro de sintaxe no JavaScript que interrompia a execução do script principal.
+- Removida dependência de animação/IntersectionObserver para exibir conteúdo.
+- Adicionada camada emergencial de visibilidade no CSS para impedir página preta/vazia.
+- Mantido conteúdo visível por padrão, mesmo se algum script falhar no navegador do usuário.
+- Atualizado título principal para: "Como eliminar lacunas críticas do seu trabalho na Era da IA".
+- Atualizados title, metadados e Open Graph.
+- Atualizada imagem OG com o novo título.
+
+Validações executadas:
+- JavaScript validado com node --check: OK.
+- Tags <style> e <script> balanceadas: OK.
+- Regra .reveal com opacity:0 removida: OK.
+- Patch de visibilidade presente: OK.
+- Breakpoints responsivos 1024, 768, 480 e 360 presentes: OK.
+
+Observação:
+- O guia continua com fundo escuro premium, mas agora o conteúdo aparece imediatamente e não depende de animação para ficar legível.
